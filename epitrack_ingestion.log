@@ -1,0 +1,193 @@
+2026-06-10 23:03:24,029 [INFO] EpiTrack — ╔══════════════════════════════════════════╗
+2026-06-10 23:03:24,030 [INFO] EpiTrack — ║  EpiTrack Full Ingestion Pipeline        ║
+2026-06-10 23:03:24,030 [INFO] EpiTrack — ║  Started: 2026-06-10 23:03:24              ║
+2026-06-10 23:03:24,030 [INFO] EpiTrack — ╚══════════════════════════════════════════╝
+2026-06-10 23:03:24,030 [INFO] EpiTrack — ═══ Starting WHO GHO ingestion ═══
+2026-06-10 23:03:24,055 [INFO] EpiTrack —   Fetching MDG_0000000017 (Tuberculosis)...
+2026-06-10 23:03:34,510 [INFO] EpiTrack —   4402 records retrieved
+2026-06-10 23:03:34,511 [ERROR] EpiTrack — WHO GHO pipeline failed: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-06-10 23:03:34,511 [INFO] EpiTrack — ═══ Starting WHO DON ingestion ═══
+2026-06-10 23:03:34,511 [INFO] EpiTrack — Fetching WHO Disease Outbreak News...
+2026-06-10 23:03:34,922 [WARNING] EpiTrack — HTTP 400 on attempt 1: https://www.who.int/api/news/diseaseoutbreaknews
+2026-06-10 23:03:35,104 [WARNING] EpiTrack — HTTP 400 on attempt 2: https://www.who.int/api/news/diseaseoutbreaknews
+2026-06-10 23:03:35,282 [WARNING] EpiTrack — HTTP 400 on attempt 3: https://www.who.int/api/news/diseaseoutbreaknews
+2026-06-10 23:03:35,282 [ERROR] EpiTrack — All retries failed for: https://www.who.int/api/news/diseaseoutbreaknews
+2026-06-10 23:03:35,284 [WARNING] EpiTrack — No WHO DON alerts returned
+2026-06-10 23:03:35,284 [INFO] EpiTrack — ═══ Starting CDC NNDSS Weekly ingestion ═══
+2026-06-10 23:03:37,776 [WARNING] EpiTrack — HTTP 404 on attempt 1: https://data.cdc.gov/resource/9dja-xn8c.json
+2026-06-10 23:03:39,946 [WARNING] EpiTrack — HTTP 404 on attempt 2: https://data.cdc.gov/resource/9dja-xn8c.json
+2026-06-10 23:04:10,005 [WARNING] EpiTrack — Request error attempt 3: HTTPSConnectionPool(host='data.cdc.gov', port=443): Read timed out. (read timeout=30)
+2026-06-10 23:04:14,005 [ERROR] EpiTrack — All retries failed for: https://data.cdc.gov/resource/9dja-xn8c.json
+2026-06-10 23:04:14,006 [INFO] EpiTrack — CDC SODA [9dja-xn8c]: 0 rows fetched
+2026-06-10 23:04:14,006 [WARNING] EpiTrack — No CDC NNDSS data returned
+2026-06-10 23:04:14,006 [INFO] EpiTrack — ═══ Starting CDC Vaccination Coverage ingestion ═══
+2026-06-10 23:04:25,785 [INFO] EpiTrack — CDC SODA [vh55-3he6]: 50000 rows fetched
+2026-06-10 23:04:25,846 [ERROR] EpiTrack — CDC Vaccination pipeline failed: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-06-10 23:04:25,846 [INFO] EpiTrack — Refreshing materialized views...
+2026-06-10 23:04:25,846 [ERROR] EpiTrack — View refresh failed: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-06-10 23:04:25,847 [INFO] EpiTrack — ╔══════════════════════════════════╗
+2026-06-10 23:04:25,847 [INFO] EpiTrack — ║  Pipeline complete in 61s       ║
+2026-06-10 23:04:25,847 [INFO] EpiTrack — ╚══════════════════════════════════╝
+2026-06-10 23:13:20,417 [INFO] EpiTrack — ╔══════════════════════════════════════════╗
+2026-06-10 23:13:20,417 [INFO] EpiTrack — ║  EpiTrack Full Ingestion Pipeline        ║
+2026-06-10 23:13:20,417 [INFO] EpiTrack — ║  Started: 2026-06-10 23:13:20              ║
+2026-06-10 23:13:20,417 [INFO] EpiTrack — ╚══════════════════════════════════════════╝
+2026-06-10 23:13:20,417 [INFO] EpiTrack — ═══ Starting WHO GHO ingestion ═══
+2026-06-10 23:13:20,421 [INFO] EpiTrack —   Fetching MDG_0000000017 (Tuberculosis)...
+2026-06-10 23:13:30,167 [INFO] EpiTrack —   4402 records retrieved
+2026-06-10 23:13:30,168 [ERROR] EpiTrack — WHO GHO pipeline failed: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-06-10 23:13:30,168 [INFO] EpiTrack — ═══ Starting WHO DON ingestion ═══
+2026-06-10 23:13:30,169 [INFO] EpiTrack — Fetching WHO Disease Outbreak News...
+2026-06-10 23:13:30,368 [WARNING] EpiTrack — HTTP 400 on attempt 1: https://www.who.int/api/news/diseaseoutbreaknews
+2026-06-10 23:13:30,536 [WARNING] EpiTrack — HTTP 400 on attempt 2: https://www.who.int/api/news/diseaseoutbreaknews
+2026-06-10 23:13:30,630 [WARNING] EpiTrack — HTTP 400 on attempt 3: https://www.who.int/api/news/diseaseoutbreaknews
+2026-06-10 23:13:30,631 [ERROR] EpiTrack — All retries failed for: https://www.who.int/api/news/diseaseoutbreaknews
+2026-06-10 23:13:30,632 [WARNING] EpiTrack — No WHO DON alerts returned
+2026-06-10 23:13:30,632 [INFO] EpiTrack — ═══ Starting CDC NNDSS Weekly ingestion ═══
+2026-06-10 23:13:30,897 [WARNING] EpiTrack — HTTP 404 on attempt 1: https://data.cdc.gov/resource/9dja-xn8c.json
+2026-06-10 23:13:31,011 [WARNING] EpiTrack — HTTP 404 on attempt 2: https://data.cdc.gov/resource/9dja-xn8c.json
+2026-06-10 23:13:31,173 [WARNING] EpiTrack — HTTP 404 on attempt 3: https://data.cdc.gov/resource/9dja-xn8c.json
+2026-06-10 23:13:31,174 [ERROR] EpiTrack — All retries failed for: https://data.cdc.gov/resource/9dja-xn8c.json
+2026-06-10 23:13:31,175 [INFO] EpiTrack — CDC SODA [9dja-xn8c]: 0 rows fetched
+2026-06-10 23:13:31,176 [WARNING] EpiTrack — No CDC NNDSS data returned
+2026-06-10 23:13:31,177 [INFO] EpiTrack — ═══ Starting CDC Vaccination Coverage ingestion ═══
+2026-06-10 23:13:39,968 [INFO] EpiTrack — CDC SODA [vh55-3he6]: 50000 rows fetched
+2026-06-10 23:13:40,034 [ERROR] EpiTrack — CDC Vaccination pipeline failed: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-06-10 23:13:40,034 [INFO] EpiTrack — Refreshing materialized views...
+2026-06-10 23:13:40,035 [ERROR] EpiTrack — View refresh failed: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-06-10 23:13:40,035 [INFO] EpiTrack — ╔══════════════════════════════════╗
+2026-06-10 23:13:40,035 [INFO] EpiTrack — ║  Pipeline complete in 19s       ║
+2026-06-10 23:13:40,035 [INFO] EpiTrack — ╚══════════════════════════════════╝
+2026-06-10 23:25:49,609 [INFO] EpiTrack — ╔══════════════════════════════════════════╗
+2026-06-10 23:25:49,609 [INFO] EpiTrack — ║  EpiTrack Full Ingestion Pipeline        ║
+2026-06-10 23:25:49,609 [INFO] EpiTrack — ║  Started: 2026-06-10 23:25:49              ║
+2026-06-10 23:25:49,609 [INFO] EpiTrack — ╚══════════════════════════════════════════╝
+2026-06-10 23:25:49,609 [INFO] EpiTrack — ═══ Starting WHO GHO ingestion ═══
+2026-06-10 23:25:49,620 [INFO] EpiTrack —   Fetching MDG_0000000017 (Tuberculosis)...
+2026-06-10 23:25:53,884 [INFO] EpiTrack —   4402 records retrieved
+2026-06-10 23:25:53,903 [ERROR] EpiTrack — WHO GHO pipeline failed: (psycopg2.errors.UndefinedTable) relation "diseases" does not exist
+LINE 1: SELECT disease_id FROM diseases WHERE who_indicator_code = '...
+                               ^
+
+[SQL: SELECT disease_id FROM diseases WHERE who_indicator_code = %(code)s]
+[parameters: {'code': 'MDG_0000000017'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-06-10 23:25:53,903 [INFO] EpiTrack — ═══ Starting WHO DON ingestion ═══
+2026-06-10 23:25:53,903 [INFO] EpiTrack — Fetching WHO Disease Outbreak News...
+2026-06-10 23:25:54,205 [WARNING] EpiTrack — HTTP 400 on attempt 1: https://www.who.int/api/news/diseaseoutbreaknews
+2026-06-10 23:25:54,372 [WARNING] EpiTrack — HTTP 400 on attempt 2: https://www.who.int/api/news/diseaseoutbreaknews
+2026-06-10 23:25:54,841 [WARNING] EpiTrack — HTTP 400 on attempt 3: https://www.who.int/api/news/diseaseoutbreaknews
+2026-06-10 23:25:54,841 [ERROR] EpiTrack — All retries failed for: https://www.who.int/api/news/diseaseoutbreaknews
+2026-06-10 23:25:54,843 [WARNING] EpiTrack — No WHO DON alerts returned
+2026-06-10 23:25:54,843 [INFO] EpiTrack — ═══ Starting CDC NNDSS Weekly ingestion ═══
+2026-06-10 23:25:55,053 [WARNING] EpiTrack — HTTP 404 on attempt 1: https://data.cdc.gov/resource/9dja-xn8c.json
+2026-06-10 23:26:25,113 [WARNING] EpiTrack — Request error attempt 2: HTTPSConnectionPool(host='data.cdc.gov', port=443): Read timed out. (read timeout=30)
+2026-06-10 23:26:27,217 [WARNING] EpiTrack — HTTP 404 on attempt 3: https://data.cdc.gov/resource/9dja-xn8c.json
+2026-06-10 23:26:27,217 [ERROR] EpiTrack — All retries failed for: https://data.cdc.gov/resource/9dja-xn8c.json
+2026-06-10 23:26:27,218 [INFO] EpiTrack — CDC SODA [9dja-xn8c]: 0 rows fetched
+2026-06-10 23:26:27,219 [WARNING] EpiTrack — No CDC NNDSS data returned
+2026-06-10 23:26:27,219 [INFO] EpiTrack — ═══ Starting CDC Vaccination Coverage ingestion ═══
+2026-06-10 23:26:58,059 [WARNING] EpiTrack — Request error attempt 1: HTTPSConnectionPool(host='data.cdc.gov', port=443): Read timed out. (read timeout=30)
+2026-06-10 23:27:07,330 [INFO] EpiTrack — CDC SODA [vh55-3he6]: 50000 rows fetched
+2026-06-10 23:27:27,187 [INFO] EpiTrack — ═══ CDC Vaccination complete — 0 rows ═══
+2026-06-10 23:27:27,188 [INFO] EpiTrack — Refreshing materialized views...
+2026-06-10 23:27:27,189 [ERROR] EpiTrack — View refresh failed: (psycopg2.errors.UndefinedFunction) procedure refresh_all_views() does not exist
+LINE 1: CALL refresh_all_views()
+             ^
+HINT:  No procedure matches the given name and argument types. You might need to add explicit type casts.
+
+[SQL: CALL refresh_all_views()]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-06-10 23:27:27,189 [INFO] EpiTrack — ╔══════════════════════════════════╗
+2026-06-10 23:27:27,189 [INFO] EpiTrack — ║  Pipeline complete in 97s       ║
+2026-06-10 23:27:27,189 [INFO] EpiTrack — ╚══════════════════════════════════╝
+2026-06-10 23:28:02,689 [INFO] EpiTrack — ╔══════════════════════════════════════════╗
+2026-06-10 23:28:02,690 [INFO] EpiTrack — ║  EpiTrack Full Ingestion Pipeline        ║
+2026-06-10 23:28:02,690 [INFO] EpiTrack — ║  Started: 2026-06-10 23:28:02              ║
+2026-06-10 23:28:02,690 [INFO] EpiTrack — ╚══════════════════════════════════════════╝
+2026-06-10 23:28:02,690 [INFO] EpiTrack — ═══ Starting WHO GHO ingestion ═══
+2026-06-10 23:28:02,697 [INFO] EpiTrack —   Fetching MDG_0000000017 (Tuberculosis)...
+2026-06-10 23:28:09,449 [INFO] EpiTrack —   4402 records retrieved
+2026-06-10 23:28:09,463 [WARNING] EpiTrack —   Disease not found in DB for code MDG_0000000017 — skipping
+2026-06-10 23:28:09,464 [INFO] EpiTrack —   Fetching MALARIA_EST_INCIDENCE (Malaria)...
+2026-06-10 23:28:15,341 [INFO] EpiTrack —   2680 records retrieved
+2026-06-10 23:28:15,343 [WARNING] EpiTrack —   Disease not found in DB for code MALARIA_EST_INCIDENCE — skipping
+2026-06-10 23:28:15,343 [INFO] EpiTrack —   Fetching HIV_0000000001 (HIV/AIDS)...
+2026-06-10 23:28:24,958 [INFO] EpiTrack —   3693 records retrieved
+2026-06-10 23:28:24,959 [WARNING] EpiTrack —   Disease not found in DB for code HIV_0000000001 — skipping
+2026-06-10 23:28:24,960 [INFO] EpiTrack —   Fetching WHS3_51 (Cholera)...
+2026-06-10 23:28:25,924 [WARNING] EpiTrack —   No data returned for WHS3_51
+2026-06-10 23:28:25,924 [INFO] EpiTrack —   Fetching WHS3_52 (Typhoid)...
+2026-06-10 23:28:27,118 [WARNING] EpiTrack —   No data returned for WHS3_52
+2026-06-10 23:28:27,125 [INFO] EpiTrack —   Fetching WHS3_43 (Measles)...
+2026-06-10 23:28:44,461 [INFO] EpiTrack —   8489 records retrieved
+2026-06-10 23:28:44,462 [WARNING] EpiTrack —   Disease not found in DB for code WHS3_43 — skipping
+2026-06-10 23:28:44,463 [INFO] EpiTrack —   Fetching WHS3_48 (Pertussis)...
+2026-06-10 23:28:45,546 [WARNING] EpiTrack —   No data returned for WHS3_48
+2026-06-10 23:28:45,546 [INFO] EpiTrack —   Fetching WHS3_53 (Meningitis)...
+2026-06-10 23:28:53,135 [INFO] EpiTrack —   3339 records retrieved
+2026-06-10 23:28:53,137 [WARNING] EpiTrack —   Disease not found in DB for code WHS3_53 — skipping
+2026-06-10 23:28:53,137 [INFO] EpiTrack —   Fetching WHS3_41 (Diphtheria)...
+2026-06-10 23:29:12,968 [INFO] EpiTrack —   8530 records retrieved
+2026-06-10 23:29:12,970 [WARNING] EpiTrack —   Disease not found in DB for code WHS3_41 — skipping
+2026-06-10 23:29:12,970 [INFO] EpiTrack —   Fetching WHS3_49 (Poliomyelitis)...
+2026-06-10 23:29:26,892 [INFO] EpiTrack —   6869 records retrieved
+2026-06-10 23:29:26,893 [WARNING] EpiTrack —   Disease not found in DB for code WHS3_49 — skipping
+2026-06-10 23:29:26,894 [INFO] EpiTrack — ═══ WHO GHO complete — 0 total rows ═══
+2026-06-10 23:29:26,894 [INFO] EpiTrack — ═══ Starting WHO DON ingestion ═══
+2026-06-10 23:29:26,894 [INFO] EpiTrack — Fetching WHO Disease Outbreak News...
+2026-06-10 23:29:27,165 [WARNING] EpiTrack — HTTP 400 on attempt 1: https://www.who.int/api/news/diseaseoutbreaknews
+2026-06-10 23:29:27,320 [WARNING] EpiTrack — HTTP 400 on attempt 2: https://www.who.int/api/news/diseaseoutbreaknews
+2026-06-10 23:29:27,543 [WARNING] EpiTrack — HTTP 400 on attempt 3: https://www.who.int/api/news/diseaseoutbreaknews
+2026-06-10 23:29:27,550 [ERROR] EpiTrack — All retries failed for: https://www.who.int/api/news/diseaseoutbreaknews
+2026-06-10 23:29:27,553 [WARNING] EpiTrack — No WHO DON alerts returned
+2026-06-10 23:29:27,553 [INFO] EpiTrack — ═══ Starting CDC NNDSS Weekly ingestion ═══
+2026-06-10 23:29:27,867 [WARNING] EpiTrack — HTTP 404 on attempt 1: https://data.cdc.gov/resource/9dja-xn8c.json
+2026-06-10 23:29:28,052 [WARNING] EpiTrack — HTTP 404 on attempt 2: https://data.cdc.gov/resource/9dja-xn8c.json
+2026-06-10 23:29:30,219 [WARNING] EpiTrack — HTTP 404 on attempt 3: https://data.cdc.gov/resource/9dja-xn8c.json
+2026-06-10 23:29:30,219 [ERROR] EpiTrack — All retries failed for: https://data.cdc.gov/resource/9dja-xn8c.json
+2026-06-10 23:29:30,220 [INFO] EpiTrack — CDC SODA [9dja-xn8c]: 0 rows fetched
+2026-06-10 23:29:30,221 [WARNING] EpiTrack — No CDC NNDSS data returned
+2026-06-10 23:29:30,221 [INFO] EpiTrack — ═══ Starting CDC Vaccination Coverage ingestion ═══
+2026-06-10 23:29:39,379 [INFO] EpiTrack — CDC SODA [vh55-3he6]: 50000 rows fetched
+2026-06-10 23:30:01,989 [INFO] EpiTrack — ═══ CDC Vaccination complete — 1964 rows ═══
+2026-06-10 23:30:02,008 [INFO] EpiTrack — Refreshing materialized views...
+2026-06-10 23:30:02,010 [ERROR] EpiTrack — View refresh failed: (psycopg2.errors.UndefinedTable) relation "mv_global_burden_summary" does not exist
+CONTEXT:  SQL statement "REFRESH MATERIALIZED VIEW CONCURRENTLY mv_global_burden_summary"
+PL/pgSQL function refresh_all_views() line 4 at SQL statement
+
+[SQL: CALL refresh_all_views()]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-06-10 23:30:02,010 [INFO] EpiTrack — ╔══════════════════════════════════╗
+2026-06-10 23:30:02,011 [INFO] EpiTrack — ║  Pipeline complete in 119s       ║
+2026-06-10 23:30:02,011 [INFO] EpiTrack — ╚══════════════════════════════════╝
